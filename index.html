@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="start.js" defer></script>
+</head>
+
+<body>
+<p class="text"></p>
+<button class="btn"></button>
+
+    <div class="form1-container">
+        <div class="header">
+            <h2>Регистрация</h2>
+        </div>
+        <form action="" class="form1">
+            <input type="text" style="margin-bottom: 10px;" class="name" placeholder="Введите Имя и Фамилию"
+                required><br>
+            <input type="text" style="margin-bottom: 10px;" class="login" placeholder="Введите логин" required><br>
+            <input type="password" style="margin-bottom: 10px;" class="password" placeholder="Введите пароль" required><br>
+            <button class="btn-FormR">Отправить</button><br>
+        </form>
+    </div>
+
+<div class="form2-container">
+        <div class="header">
+            <h2>Авторизация</h2>
+        </div>
+        <form action="" class="form2">
+            <input type="text" style="margin-bottom: 10px;" class="login-A" placeholder="Введите логин" required><br>
+            <input type="password" style="margin-bottom: 10px;" class="password-A" placeholder="Введите пароль" required><br>
+            <button class="btn-FormA">Отправить</button><br>
+        </form>
+ </div>
+
+ <div id="quiz-container">
+        <h1>Квиз</h1>
+        <div id="question-container">
+            <p id="question"></p>
+            <div id="options"></div>
+            <button id="next-btn">Следующий вопрос</button>
+        </div>
+        <div id="result-container">
+            <h2>Результаты:</h2>
+            <p id="score"></p>
+            <button id="restart-btn">Начать заново</button>
+        </div>
+        
+    </div> 
+
+</body>
+
+</html>
